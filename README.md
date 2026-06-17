@@ -48,9 +48,3 @@ I'm a CS student at PUC Minas, building things on the side, figuring it out as I
 `HTML` `JavaScript` `CSS`
 
 #
-
-### 📊 Stats
-
-![Daniel's GitHub stats](https://github-readme-stats.vercel.app/api?username=danielfigues&theme=dark&show_icons=true)
-
-#
