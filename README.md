@@ -46,5 +46,7 @@ I'm a CS student at PUC Minas, building things on the side, figuring it out as I
 <!-- PROJECT CARD 3 -->
 **[Lorem-Vidium](https://github.com/danielfigues/Lorem-Vidium)** — Movie Catalog that integrates TMDB api
 `HTML` `JavaScript` `CSS`
-
 #
+
+![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DanielFigues&theme=2077)
+![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DanielFigues&theme=2077)
